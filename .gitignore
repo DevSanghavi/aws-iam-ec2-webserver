@@ -1,0 +1,11 @@
+# Never commit secrets or keys
+*.pem
+*.ppk
+*.key
+.env
+*.csv
+.aws/
+credentials
+
+.qodo/
+*.pem
